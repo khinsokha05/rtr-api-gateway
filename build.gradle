@@ -23,7 +23,7 @@ jib {
         // For private registry authentication
         auth {
             username = "khinsokha05"
-            password = "ghp_"
+            password = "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"
         }
     }
 }
@@ -63,3 +63,4 @@ dependencyManagement {
 tasks.named('test') {
     useJUnitPlatform()
 }
+
